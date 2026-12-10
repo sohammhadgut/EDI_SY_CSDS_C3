@@ -1,0 +1,9 @@
+{
+  "bias_correction": 0.7793112357425435,
+  "thresholds": {
+    "severe_underperform_pct": -48.90185573188785,
+    "mild_underperform_pct": -24.10936998275583,
+    "overperform_pct": 49.34481415085611,
+    "mild_overperform_pct": 16.61766282859466
+  }
+}

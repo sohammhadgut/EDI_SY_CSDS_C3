@@ -1,0 +1,18 @@
+[
+  "irradiance_wm2",
+  "rainfall_mm",
+  "rh_pct",
+  "slp_hpa",
+  "temp_c",
+  "visibility_km",
+  "wind_speed_ms",
+  "wind_dir_deg",
+  "hour_of_day",
+  "day_of_year",
+  "month",
+  "sin_hour",
+  "cos_hour",
+  "sin_day",
+  "cos_day",
+  "station_capacity_kwh"
+]

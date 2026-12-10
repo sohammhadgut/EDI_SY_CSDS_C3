@@ -1,0 +1,37 @@
+.DS_Store
+**/__pycache__/
+*.py[cod]
+Forecasting DashBoard/data/raw/ml_ready_dataset.csv
+Forecasting DashBoard/data/train.csv
+Forecasting DashBoard/data/val.csv
+Forecasting DashBoard/data/test.csv
+Forecasting DashBoard/models/*.joblib
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
