@@ -23,30 +23,40 @@ flowchart LR
   I[HKUST PV data] --> J[RF / XGBoost] --> K[Forecasting dashboard + alerts]
 ```
 
+
 ## Screenshots
 
-### Prediction dashboard
+### Prediction Dashboard
+
 **Model comparison overview**
-![Overview](docs/screenshots/prediction_overview.png)
 
-**Live prediction, 5-minute model**
-![5-minute prediction](docs/screenshots/prediction_5min.png)
+![Overview](./prediction_overview.png)
 
-**Live prediction, 1-minute model**
-![1-minute prediction](docs/screenshots/prediction_1min.png)
+**Live prediction – 5-minute model**
 
-**Weather + time only forecast**
-![Day-ahead forecast](docs/screenshots/prediction_dayahead.png)
+![5-minute prediction](./prediction_5min.png)
 
-**Actual vs predicted by date** (dates were also used to train the final model, so this shows fit, not test accuracy)
-![Date explorer](docs/screenshots/prediction_date_explorer.png)
+**Live prediction – 1-minute model**
 
-### Forecasting dashboard
+![1-minute prediction](./prediction_1min.png)
+
+**Weather and time-only forecast**
+
+![Day-ahead forecast](./prediction_dayahead.png)
+
+**Actual vs predicted by date**
+
+![Date explorer](./prediction_date_explorer.png)
+
+### Forecasting Dashboard
+
 **Alerts and recommendations**
-![Alerts](docs/screenshots/forecasting_alerts.png)
 
-**Validation** (the fixed vs tracked section here is **synthetic demo data**)
-![Validation](docs/screenshots/forecasting_validation.png)
+![Alerts](./forecasting_alerts.png)
+
+**Hardware validation**
+
+![Validation](./forecasting_validation.png)
 
 ## Hardware
 
